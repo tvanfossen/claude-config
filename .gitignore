@@ -1,0 +1,37 @@
+# Credentials and auth
+.credentials.json
+
+# Local settings (machine-specific)
+settings.json
+
+# Session history (massive, private, possibly contains IP)
+projects/
+
+# Auto-generated plan files
+plans/
+
+# Cache
+cache/
+
+# Plugins (installed from marketplace, not portable)
+plugins/
+
+# Per-project memory (may contain employer IP)
+memory/
+
+# Temporary files
+tmp/
+
+# Runtime/session data
+backups/
+debug/
+file-history/
+history.jsonl
+ide/
+paste-cache/
+shell-snapshots/
+stats-cache.json
+statsig/
+tasks/
+telemetry/
+todos/
